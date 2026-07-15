@@ -6,3 +6,5 @@ export const store = configureStore({
     product: productReducer, // from this product we can access the values using useSelector
   },
 });
+
+export default store;

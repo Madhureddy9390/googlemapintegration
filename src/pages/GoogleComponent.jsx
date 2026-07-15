@@ -12,7 +12,7 @@ function GoogleComponent() {
   // Once loaded, window.google.maps becomes available.
 
   const { isLoaded } = useLoadScript({
-    googleMapsApiKey: "AIzaSyBeofey7J0brfB0XClHepQDqh6j1pOgwUk", // API key generated from Google Cloud Platform
+    googleMapsApiKey: import.meta.env.VITE_GOOGLE_MAPS_API_KEY, // API key generated from Google Cloud Platform
   });
   const [ShowGoogleMap, setShowGoogleMap] = useState(false);
   const center = {
